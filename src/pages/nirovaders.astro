@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Nirovaders from '../components/Nirovaders';
+---
+
+<BaseLayout title="NIROVADERS">
+  <a slot="back" href="/">&larr; ~/index</a>
+  <div class="game-wrap">
+    <Nirovaders client:only="react" />
+  </div>
+</BaseLayout>
+
+<style>
+  .game-wrap {
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+</style>
